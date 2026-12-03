@@ -1,0 +1,163 @@
+{
+  "schema": 1,
+  "script": "kufic",
+  "glyphId": "kufic.zah.final",
+  "letter": "ظ",
+  "form": "final",
+  "unit": 1.0,
+  "box": {
+    "w": 12,
+    "h": 12
+  },
+  "baselineY": 8.0,
+  "strokes": [
+    {
+      "id": "s1",
+      "order": 1,
+      "dir": "path",
+      "role": "body",
+      "points": [
+        [
+          12,
+          8
+        ],
+        [
+          11.0,
+          8
+        ],
+        [
+          10.0,
+          8
+        ]
+      ],
+      "tolerance": 0.35,
+      "snapAngles": [
+        0,
+        45,
+        90,
+        135,
+        180,
+        225,
+        270,
+        315
+      ]
+    },
+    {
+      "id": "s2",
+      "order": 2,
+      "dir": "path",
+      "role": "body",
+      "points": [
+        [
+          10,
+          8
+        ],
+        [
+          10,
+          6
+        ],
+        [
+          8,
+          5
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          10,
+          8
+        ]
+      ],
+      "tolerance": 0.35,
+      "snapAngles": [
+        0,
+        45,
+        90,
+        135,
+        180,
+        225,
+        270,
+        315
+      ]
+    },
+    {
+      "id": "s3",
+      "order": 3,
+      "dir": "path",
+      "role": "body",
+      "points": [
+        [
+          7,
+          7
+        ],
+        [
+          7,
+          2
+        ]
+      ],
+      "tolerance": 0.35,
+      "snapAngles": [
+        0,
+        45,
+        90,
+        135,
+        180,
+        225,
+        270,
+        315
+      ]
+    },
+    {
+      "id": "s4",
+      "order": 4,
+      "dir": "path",
+      "role": "dot",
+      "points": [
+        [
+          9.98,
+          2.82
+        ],
+        [
+          9.62,
+          3.18
+        ]
+      ],
+      "tolerance": 0.35,
+      "snapAngles": [
+        0,
+        45,
+        90,
+        135,
+        180,
+        225,
+        270,
+        315
+      ]
+    }
+  ],
+  "dots": [],
+  "keypoints": {},
+  "ratios": [],
+  "nib": {
+    "angleDeg": 45,
+    "widthUnits": 0.5
+  },
+  "tips": {
+    "ar": [],
+    "en": []
+  },
+  "provenance": {
+    "author": "Midad project — original practice geometry",
+    "reviewedBy": null,
+    "license": "own",
+    "date": "2026-11-16",
+    "reviewStatus": "unreviewed"
+  },
+  "level": 2,
+  "family": 6
+}

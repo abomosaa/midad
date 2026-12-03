@@ -1,0 +1,183 @@
+{
+  "schema": 1,
+  "script": "ruqah",
+  "glyphId": "ruqah.tha.initial",
+  "letter": "ث",
+  "form": "initial",
+  "unit": 1.0,
+  "box": {
+    "w": 12,
+    "h": 12
+  },
+  "baselineY": 8.0,
+  "strokes": [
+    {
+      "id": "s1",
+      "order": 1,
+      "dir": "path",
+      "role": "body",
+      "points": [
+        [
+          9.5,
+          5.8
+        ],
+        [
+          9.4432,
+          6.0168
+        ],
+        [
+          9.3696,
+          6.3304
+        ],
+        [
+          9.2744,
+          6.6856
+        ],
+        [
+          9.1528,
+          7.0272
+        ],
+        [
+          9.0,
+          7.3
+        ],
+        [
+          8.84,
+          7.5024
+        ],
+        [
+          8.676,
+          7.6712
+        ],
+        [
+          8.472,
+          7.8088
+        ],
+        [
+          8.192,
+          7.9176
+        ],
+        [
+          7.8,
+          8.0
+        ],
+        [
+          7.2768,
+          8.0448
+        ],
+        [
+          6.6464,
+          8.0504
+        ],
+        [
+          5.9376,
+          8.0336
+        ],
+        [
+          5.1792,
+          8.0112
+        ],
+        [
+          4.4,
+          8.0
+        ],
+        [
+          3.5136,
+          8.0
+        ],
+        [
+          2.5008,
+          8.0
+        ],
+        [
+          1.4912,
+          8.0
+        ],
+        [
+          0.6144,
+          8.0
+        ],
+        [
+          0,
+          8
+        ]
+      ],
+      "tolerance": 0.42,
+      "snapAngles": []
+    },
+    {
+      "id": "s2",
+      "order": 2,
+      "dir": "path",
+      "role": "dot",
+      "points": [
+        [
+          6.73,
+          4.22
+        ],
+        [
+          6.37,
+          4.58
+        ]
+      ],
+      "tolerance": 0.42,
+      "snapAngles": []
+    },
+    {
+      "id": "s3",
+      "order": 3,
+      "dir": "path",
+      "role": "dot",
+      "points": [
+        [
+          5.13,
+          4.22
+        ],
+        [
+          4.77,
+          4.58
+        ]
+      ],
+      "tolerance": 0.42,
+      "snapAngles": []
+    },
+    {
+      "id": "s4",
+      "order": 4,
+      "dir": "path",
+      "role": "dot",
+      "points": [
+        [
+          5.93,
+          2.72
+        ],
+        [
+          5.57,
+          3.08
+        ]
+      ],
+      "tolerance": 0.42,
+      "snapAngles": []
+    }
+  ],
+  "dots": [],
+  "keypoints": {},
+  "ratios": [],
+  "nib": {
+    "angleDeg": 35,
+    "widthUnits": 0.42
+  },
+  "tips": {
+    "ar": [],
+    "en": []
+  },
+  "provenance": {
+    "author": "Midad project — original practice geometry",
+    "reviewedBy": null,
+    "license": "own",
+    "date": "2026-11-16",
+    "reviewStatus": "unreviewed"
+  },
+  "level": 2,
+  "family": 1
+}

@@ -1,0 +1,7 @@
+{
+  "schema": 1,
+  "packs": [
+    "kufic/pack.json",
+    "ruqah/pack.json"
+  ]
+}

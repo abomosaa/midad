@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Midad</string>
+    <string name="tagline">From the dot to the masterpiece</string>
+    <string name="start_learning">Start your journey</string>
+    <string name="offline_message">Practise Arabic calligraphy, step by step, entirely offline.</string>
+    <string name="practice_guide_notice">Experimental practice guides; not yet reviewed by a calligrapher.</string>
+</resources>

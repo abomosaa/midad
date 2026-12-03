@@ -1,0 +1,147 @@
+{
+  "schema": 1,
+  "script": "ruqah",
+  "glyphId": "ruqah.zay.isolated",
+  "letter": "ز",
+  "form": "isolated",
+  "unit": 1.0,
+  "box": {
+    "w": 12,
+    "h": 12
+  },
+  "baselineY": 8.0,
+  "strokes": [
+    {
+      "id": "s1",
+      "order": 1,
+      "dir": "path",
+      "role": "body",
+      "points": [
+        [
+          8.9,
+          6.0
+        ],
+        [
+          8.8752,
+          6.2376
+        ],
+        [
+          8.8496,
+          6.5768
+        ],
+        [
+          8.8064,
+          6.9672
+        ],
+        [
+          8.7288,
+          7.3584
+        ],
+        [
+          8.6,
+          7.7
+        ],
+        [
+          8.4168,
+          7.9936
+        ],
+        [
+          8.1904,
+          8.2728
+        ],
+        [
+          7.9256,
+          8.5352
+        ],
+        [
+          7.6272,
+          8.7784
+        ],
+        [
+          7.3,
+          9.0
+        ],
+        [
+          6.9312,
+          9.2064
+        ],
+        [
+          6.5176,
+          9.3992
+        ],
+        [
+          6.0784,
+          9.5688
+        ],
+        [
+          5.6328,
+          9.7056
+        ],
+        [
+          5.2,
+          9.8
+        ],
+        [
+          4.7464,
+          9.836
+        ],
+        [
+          4.2592,
+          9.82
+        ],
+        [
+          3.7888,
+          9.776
+        ],
+        [
+          3.3856,
+          9.728
+        ],
+        [
+          3.1,
+          9.7
+        ]
+      ],
+      "tolerance": 0.42,
+      "snapAngles": []
+    },
+    {
+      "id": "s2",
+      "order": 2,
+      "dir": "path",
+      "role": "dot",
+      "points": [
+        [
+          8.73,
+          3.62
+        ],
+        [
+          8.37,
+          3.98
+        ]
+      ],
+      "tolerance": 0.42,
+      "snapAngles": []
+    }
+  ],
+  "dots": [],
+  "keypoints": {},
+  "ratios": [],
+  "nib": {
+    "angleDeg": 35,
+    "widthUnits": 0.42
+  },
+  "tips": {
+    "ar": [],
+    "en": []
+  },
+  "provenance": {
+    "author": "Midad project — original practice geometry",
+    "reviewedBy": null,
+    "license": "own",
+    "date": "2026-11-16",
+    "reviewStatus": "unreviewed"
+  },
+  "level": 1,
+  "family": 3
+}

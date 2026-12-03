@@ -1,0 +1,131 @@
+{
+  "schema": 1,
+  "script": "ruqah",
+  "glyphId": "ruqah.alif.final",
+  "letter": "ا",
+  "form": "final",
+  "unit": 1.0,
+  "box": {
+    "w": 12,
+    "h": 12
+  },
+  "baselineY": 8.0,
+  "strokes": [
+    {
+      "id": "s1",
+      "order": 1,
+      "dir": "path",
+      "role": "body",
+      "points": [
+        [
+          12,
+          8
+        ],
+        [
+          9.6,
+          8
+        ],
+        [
+          7.2,
+          8
+        ]
+      ],
+      "tolerance": 0.42,
+      "snapAngles": []
+    },
+    {
+      "id": "s2",
+      "order": 2,
+      "dir": "path",
+      "role": "body",
+      "points": [
+        [
+          8.1,
+          2.8
+        ],
+        [
+          8.076,
+          3.0112
+        ],
+        [
+          8.044,
+          3.3056
+        ],
+        [
+          8.004,
+          3.6544
+        ],
+        [
+          7.956,
+          4.0288
+        ],
+        [
+          7.9,
+          4.4
+        ],
+        [
+          7.8312,
+          4.7808
+        ],
+        [
+          7.7496,
+          5.1904
+        ],
+        [
+          7.6624,
+          5.6096
+        ],
+        [
+          7.5768,
+          6.0192
+        ],
+        [
+          7.5,
+          6.4
+        ],
+        [
+          7.4288,
+          6.7712
+        ],
+        [
+          7.3584,
+          7.1456
+        ],
+        [
+          7.2936,
+          7.4944
+        ],
+        [
+          7.2392,
+          7.7888
+        ],
+        [
+          7.2,
+          8
+        ]
+      ],
+      "tolerance": 0.42,
+      "snapAngles": []
+    }
+  ],
+  "dots": [],
+  "keypoints": {},
+  "ratios": [],
+  "nib": {
+    "angleDeg": 35,
+    "widthUnits": 0.42
+  },
+  "tips": {
+    "ar": [],
+    "en": []
+  },
+  "provenance": {
+    "author": "Midad project — original practice geometry",
+    "reviewedBy": null,
+    "license": "own",
+    "date": "2026-11-16",
+    "reviewStatus": "unreviewed"
+  },
+  "level": 2,
+  "family": 0
+}

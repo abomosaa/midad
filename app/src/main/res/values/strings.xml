@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">مداد</string>
+    <string name="tagline">من النقطة إلى اللوحة</string>
+    <string name="start_learning">ابدأ رحلتك</string>
+    <string name="offline_message">تدرّب على الخط العربي، خطوة بخطوة، دون اتصال.</string>
+    <string name="practice_guide_notice">أدلة تدريب تجريبية؛ لم يراجعها خطّاط بعد.</string>
+</resources>

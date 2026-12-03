@@ -1,0 +1,263 @@
+{
+  "schema": 1,
+  "script": "kufic",
+  "glyphId": "kufic.word.midad",
+  "letter": "مداد",
+  "form": "word",
+  "unit": 1.0,
+  "box": {
+    "w": 48,
+    "h": 12
+  },
+  "baselineY": 8.0,
+  "strokes": [
+    {
+      "id": "s1",
+      "order": 1,
+      "dir": "path",
+      "role": "body",
+      "points": [
+        [
+          45,
+          8
+        ],
+        [
+          45,
+          6
+        ],
+        [
+          42,
+          6
+        ],
+        [
+          42,
+          8
+        ],
+        [
+          45,
+          8
+        ]
+      ],
+      "tolerance": 0.35,
+      "snapAngles": [
+        0,
+        45,
+        90,
+        135,
+        180,
+        225,
+        270,
+        315
+      ]
+    },
+    {
+      "id": "s2",
+      "order": 2,
+      "dir": "path",
+      "role": "body",
+      "points": [
+        [
+          42,
+          8
+        ],
+        [
+          36,
+          8
+        ]
+      ],
+      "tolerance": 0.35,
+      "snapAngles": [
+        0,
+        45,
+        90,
+        135,
+        180,
+        225,
+        270,
+        315
+      ]
+    },
+    {
+      "id": "s3",
+      "order": 3,
+      "dir": "path",
+      "role": "body",
+      "points": [
+        [
+          36,
+          8
+        ],
+        [
+          34.0,
+          8
+        ],
+        [
+          32.0,
+          8
+        ]
+      ],
+      "tolerance": 0.35,
+      "snapAngles": [
+        0,
+        45,
+        90,
+        135,
+        180,
+        225,
+        270,
+        315
+      ]
+    },
+    {
+      "id": "s4",
+      "order": 4,
+      "dir": "path",
+      "role": "body",
+      "points": [
+        [
+          32,
+          3
+        ],
+        [
+          34,
+          5
+        ],
+        [
+          32,
+          8
+        ],
+        [
+          27,
+          8
+        ]
+      ],
+      "tolerance": 0.35,
+      "snapAngles": [
+        0,
+        45,
+        90,
+        135,
+        180,
+        225,
+        270,
+        315
+      ]
+    },
+    {
+      "id": "s5",
+      "order": 5,
+      "dir": "path",
+      "role": "body",
+      "points": [
+        [
+          20,
+          2
+        ],
+        [
+          20,
+          8
+        ]
+      ],
+      "tolerance": 0.35,
+      "snapAngles": [
+        0,
+        45,
+        90,
+        135,
+        180,
+        225,
+        270,
+        315
+      ]
+    },
+    {
+      "id": "s6",
+      "order": 6,
+      "dir": "path",
+      "role": "body",
+      "points": [
+        [
+          8,
+          3
+        ],
+        [
+          10,
+          5
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          3,
+          8
+        ]
+      ],
+      "tolerance": 0.35,
+      "snapAngles": [
+        0,
+        45,
+        90,
+        135,
+        180,
+        225,
+        270,
+        315
+      ]
+    }
+  ],
+  "dots": [],
+  "keypoints": {},
+  "ratios": [],
+  "nib": {
+    "angleDeg": 45,
+    "widthUnits": 0.5
+  },
+  "tips": {
+    "ar": [],
+    "en": []
+  },
+  "provenance": {
+    "author": "Midad project — original practice geometry",
+    "reviewedBy": null,
+    "license": "own",
+    "date": "2026-11-16",
+    "reviewStatus": "unreviewed"
+  },
+  "level": 3,
+  "family": 0,
+  "composition": {
+    "direction": "rtl",
+    "letters": [
+      "م",
+      "د",
+      "ا",
+      "د"
+    ],
+    "forms": [
+      "initial",
+      "final",
+      "isolated",
+      "isolated"
+    ],
+    "status": "experimental composition; not expert-reviewed"
+  },
+  "anchors": [
+    {
+      "strokeId": "s1",
+      "fraction": 0.7
+    },
+    {
+      "strokeId": "s3",
+      "fraction": 1.0
+    },
+    {
+      "strokeId": "s5",
+      "fraction": 1.0
+    },
+    {
+      "strokeId": "s6",
+      "fraction": 0.562707
+    }
+  ]
+}

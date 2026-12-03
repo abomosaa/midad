@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "script": "ruqah",
+  "glyphId": "ruqah.drill.vertical",
+  "letter": "│",
+  "form": "drill",
+  "unit": 1.0,
+  "box": {
+    "w": 12,
+    "h": 12
+  },
+  "baselineY": 8.0,
+  "strokes": [
+    {
+      "id": "s1",
+      "order": 1,
+      "dir": "path",
+      "role": "body",
+      "points": [
+        [
+          6,
+          2
+        ],
+        [
+          6,
+          10
+        ]
+      ],
+      "tolerance": 0.42,
+      "snapAngles": []
+    }
+  ],
+  "dots": [],
+  "keypoints": {},
+  "ratios": [],
+  "nib": {
+    "angleDeg": 35,
+    "widthUnits": 0.42
+  },
+  "tips": {
+    "ar": [],
+    "en": []
+  },
+  "provenance": {
+    "author": "Midad project — original practice geometry",
+    "reviewedBy": null,
+    "license": "own",
+    "date": "2026-11-16",
+    "reviewStatus": "unreviewed"
+  },
+  "level": 0,
+  "family": 0
+}

@@ -1,0 +1,369 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://midad.local/schema/glyph-template.schema.json",
+  "title": "Midad original practice guide, schema 1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "script",
+    "glyphId",
+    "letter",
+    "form",
+    "unit",
+    "box",
+    "baselineY",
+    "strokes",
+    "dots",
+    "keypoints",
+    "ratios",
+    "nib",
+    "tips",
+    "provenance",
+    "level",
+    "family"
+  ],
+  "properties": {
+    "schema": {
+      "const": 1
+    },
+    "script": {
+      "enum": [
+        "kufic",
+        "ruqah"
+      ]
+    },
+    "glyphId": {
+      "type": "string",
+      "pattern": "^(kufic|ruqah)\\.[a-z_]+\\.[a-z_]+$"
+    },
+    "letter": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 40
+    },
+    "form": {
+      "enum": [
+        "drill",
+        "isolated",
+        "initial",
+        "medial",
+        "final",
+        "ligature",
+        "word"
+      ]
+    },
+    "unit": {
+      "type": "number",
+      "exclusiveMinimum": 0
+    },
+    "box": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "w",
+        "h"
+      ],
+      "properties": {
+        "w": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "h": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        }
+      }
+    },
+    "baselineY": {
+      "type": "number",
+      "minimum": 0
+    },
+    "strokes": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/stroke"
+      },
+      "minItems": 1,
+      "maxItems": 100
+    },
+    "dots": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "x",
+          "y",
+          "r"
+        ],
+        "properties": {
+          "x": {
+            "type": "number"
+          },
+          "y": {
+            "type": "number"
+          },
+          "r": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          }
+        }
+      }
+    },
+    "keypoints": {
+      "type": "object",
+      "additionalProperties": {
+        "type": [
+          "number",
+          "null"
+        ]
+      }
+    },
+    "ratios": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "name",
+          "target",
+          "tol"
+        ],
+        "properties": {
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "target": {
+            "type": "number"
+          },
+          "tol": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          }
+        }
+      }
+    },
+    "nib": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "angleDeg",
+        "widthUnits"
+      ],
+      "properties": {
+        "angleDeg": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 180
+        },
+        "widthUnits": {
+          "type": "number",
+          "exclusiveMinimum": 0,
+          "maximum": 4
+        }
+      }
+    },
+    "tips": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "ar",
+        "en"
+      ],
+      "properties": {
+        "ar": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "en": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "provenance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "author",
+        "reviewedBy",
+        "license",
+        "date",
+        "reviewStatus"
+      ],
+      "properties": {
+        "author": {
+          "type": "string",
+          "minLength": 1
+        },
+        "reviewedBy": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "license": {
+          "const": "own"
+        },
+        "date": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "reviewStatus": {
+          "enum": [
+            "unreviewed",
+            "reviewed"
+          ]
+        }
+      }
+    },
+    "level": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 3
+    },
+    "family": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 12
+    },
+    "anchors": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "strokeId",
+          "fraction"
+        ],
+        "properties": {
+          "strokeId": {
+            "type": "string",
+            "pattern": "^s[1-9][0-9]*$"
+          },
+          "fraction": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          }
+        }
+      }
+    },
+    "composition": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "direction",
+        "letters",
+        "forms",
+        "status"
+      ],
+      "properties": {
+        "direction": {
+          "const": "rtl"
+        },
+        "letters": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 1
+          },
+          "minItems": 2
+        },
+        "forms": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "isolated",
+              "initial",
+              "medial",
+              "final"
+            ]
+          },
+          "minItems": 2
+        },
+        "status": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    }
+  },
+  "$defs": {
+    "point": {
+      "type": "array",
+      "items": {
+        "type": "number"
+      },
+      "minItems": 2,
+      "maxItems": 2
+    },
+    "stroke": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "order",
+        "dir",
+        "role",
+        "points",
+        "tolerance",
+        "snapAngles"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^s[1-9][0-9]*$"
+        },
+        "order": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "dir": {
+          "enum": [
+            "rtl",
+            "ltr",
+            "up",
+            "down",
+            "path"
+          ]
+        },
+        "role": {
+          "enum": [
+            "body",
+            "dot"
+          ]
+        },
+        "points": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/point"
+          },
+          "minItems": 2,
+          "maxItems": 1000
+        },
+        "tolerance": {
+          "type": "number",
+          "exclusiveMinimum": 0,
+          "maximum": 2
+        },
+        "snapAngles": {
+          "type": "array",
+          "items": {
+            "type": "number",
+            "minimum": 0,
+            "exclusiveMaximum": 360
+          },
+          "uniqueItems": true
+        }
+      }
+    }
+  }
+}

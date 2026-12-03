@@ -1,0 +1,113 @@
+{
+  "schema": 1,
+  "script": "kufic",
+  "glyphId": "kufic.sad.isolated",
+  "letter": "ص",
+  "form": "isolated",
+  "unit": 1.0,
+  "box": {
+    "w": 12,
+    "h": 12
+  },
+  "baselineY": 8.0,
+  "strokes": [
+    {
+      "id": "s1",
+      "order": 1,
+      "dir": "path",
+      "role": "body",
+      "points": [
+        [
+          10,
+          8
+        ],
+        [
+          10,
+          5
+        ],
+        [
+          7,
+          5
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          10,
+          8
+        ]
+      ],
+      "tolerance": 0.35,
+      "snapAngles": [
+        0,
+        45,
+        90,
+        135,
+        180,
+        225,
+        270,
+        315
+      ]
+    },
+    {
+      "id": "s2",
+      "order": 2,
+      "dir": "path",
+      "role": "body",
+      "points": [
+        [
+          5,
+          8
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          3,
+          10
+        ],
+        [
+          1,
+          10
+        ],
+        [
+          1,
+          8
+        ]
+      ],
+      "tolerance": 0.35,
+      "snapAngles": [
+        0,
+        45,
+        90,
+        135,
+        180,
+        225,
+        270,
+        315
+      ]
+    }
+  ],
+  "dots": [],
+  "keypoints": {},
+  "ratios": [],
+  "nib": {
+    "angleDeg": 45,
+    "widthUnits": 0.5
+  },
+  "tips": {
+    "ar": [],
+    "en": []
+  },
+  "provenance": {
+    "author": "Midad project — original practice geometry",
+    "reviewedBy": null,
+    "license": "own",
+    "date": "2026-11-16",
+    "reviewStatus": "unreviewed"
+  },
+  "level": 1,
+  "family": 5
+}

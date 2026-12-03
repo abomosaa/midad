@@ -1,0 +1,14 @@
+<resources>
+    <string name="shell_storage_error">Local data could not be read. Try again.</string>
+    <string name="shell_search">Search letters, words or letter names</string>
+    <string name="shell_favorites">Favorites</string>
+    <string name="shell_all">All</string>
+    <string name="shell_no_favorites">No favorite guides match these filters. Use a guide star to add one.</string>
+    <string name="shell_no_matches">No matching guide. Try another letter or change the filters.</string>
+    <string name="shell_reset_filters">Reset filters</string>
+    <string name="shell_add_favorite">Add %1$s to favorites</string>
+    <string name="shell_remove_favorite">Remove %1$s from favorites</string>
+    <string name="shell_star_filled">★</string>
+    <string name="shell_star_outline">☆</string>
+    <string name="shell_cal_tool_mismatch">Use the same drawing tool for all three calibration steps.</string>
+</resources>

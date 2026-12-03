@@ -1,0 +1,129 @@
+{
+  "schema": 1,
+  "script": "ruqah",
+  "glyphId": "ruqah.drill.zigzag",
+  "letter": "〰",
+  "form": "drill",
+  "unit": 1.0,
+  "box": {
+    "w": 12,
+    "h": 12
+  },
+  "baselineY": 8.0,
+  "strokes": [
+    {
+      "id": "s1",
+      "order": 1,
+      "dir": "path",
+      "role": "body",
+      "points": [
+        [
+          10.0,
+          4.0
+        ],
+        [
+          9.728,
+          4.672
+        ],
+        [
+          9.344,
+          5.696
+        ],
+        [
+          8.896,
+          6.784
+        ],
+        [
+          8.432,
+          7.648
+        ],
+        [
+          8.0,
+          8.0
+        ],
+        [
+          7.6,
+          7.584
+        ],
+        [
+          7.2,
+          6.592
+        ],
+        [
+          6.8,
+          5.408
+        ],
+        [
+          6.4,
+          4.416
+        ],
+        [
+          6.0,
+          4.0
+        ],
+        [
+          5.6,
+          4.416
+        ],
+        [
+          5.2,
+          5.408
+        ],
+        [
+          4.8,
+          6.592
+        ],
+        [
+          4.4,
+          7.584
+        ],
+        [
+          4.0,
+          8.0
+        ],
+        [
+          3.568,
+          7.648
+        ],
+        [
+          3.104,
+          6.784
+        ],
+        [
+          2.656,
+          5.696
+        ],
+        [
+          2.272,
+          4.672
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "tolerance": 0.42,
+      "snapAngles": []
+    }
+  ],
+  "dots": [],
+  "keypoints": {},
+  "ratios": [],
+  "nib": {
+    "angleDeg": 35,
+    "widthUnits": 0.42
+  },
+  "tips": {
+    "ar": [],
+    "en": []
+  },
+  "provenance": {
+    "author": "Midad project — original practice geometry",
+    "reviewedBy": null,
+    "license": "own",
+    "date": "2026-11-16",
+    "reviewStatus": "unreviewed"
+  },
+  "level": 0,
+  "family": 0
+}

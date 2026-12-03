@@ -1,0 +1,10 @@
+.gradle/
+**/build/
+local.properties
+*.jks
+*.keystore
+.idea/
+.DS_Store
+
+# Local evaluation signing key
+dev-signing/*.keystore

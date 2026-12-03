@@ -1,0 +1,14 @@
+<resources>
+    <string name="shell_storage_error">تعذّر قراءة البيانات المحلية. أعد المحاولة.</string>
+    <string name="shell_search">ابحث عن حرف أو كلمة أو اسم حرف</string>
+    <string name="shell_favorites">المفضلة</string>
+    <string name="shell_all">الكل</string>
+    <string name="shell_no_favorites">لا توجد أدلة مفضلة تطابق هذه الخيارات. اضغط النجمة بجانب أي دليل لإضافته.</string>
+    <string name="shell_no_matches">لم نجد دليلًا مطابقًا. جرّب حرفًا آخر أو غيّر التصفية.</string>
+    <string name="shell_reset_filters">إعادة ضبط التصفية</string>
+    <string name="shell_add_favorite">أضف %1$s إلى المفضلة</string>
+    <string name="shell_remove_favorite">أزل %1$s من المفضلة</string>
+    <string name="shell_star_filled">★</string>
+    <string name="shell_star_outline">☆</string>
+    <string name="shell_cal_tool_mismatch">استخدم أداة الرسم نفسها خلال خطوات المعايرة الثلاث.</string>
+</resources>

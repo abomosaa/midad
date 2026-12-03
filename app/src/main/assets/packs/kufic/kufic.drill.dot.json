@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "script": "kufic",
+  "glyphId": "kufic.drill.dot",
+  "letter": "◆",
+  "form": "drill",
+  "unit": 1.0,
+  "box": {
+    "w": 12,
+    "h": 12
+  },
+  "baselineY": 8.0,
+  "strokes": [
+    {
+      "id": "s1",
+      "order": 1,
+      "dir": "path",
+      "role": "dot",
+      "points": [
+        [
+          6.45,
+          5.55
+        ],
+        [
+          5.55,
+          6.45
+        ]
+      ],
+      "tolerance": 0.35,
+      "snapAngles": [
+        0,
+        45,
+        90,
+        135,
+        180,
+        225,
+        270,
+        315
+      ]
+    }
+  ],
+  "dots": [],
+  "keypoints": {},
+  "ratios": [],
+  "nib": {
+    "angleDeg": 45,
+    "widthUnits": 0.5
+  },
+  "tips": {
+    "ar": [],
+    "en": []
+  },
+  "provenance": {
+    "author": "Midad project — original practice geometry",
+    "reviewedBy": null,
+    "license": "own",
+    "date": "2026-11-16",
+    "reviewStatus": "unreviewed"
+  },
+  "level": 0,
+  "family": 0
+}
